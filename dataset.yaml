@@ -1,0 +1,21 @@
+path: dataset
+
+train: images/train
+val: images/val
+
+names:
+0: person
+1: hairnet
+2: no_hairnet
+3: mask
+4: no_mask
+5: boots
+6: no_boots
+7: coverall
+8: no_coverall
+9: cellphone
+10: earmuff
+11: no_earmuff
+
+
+

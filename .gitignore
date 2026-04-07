@@ -1,0 +1,6 @@
+.env
+dataset/
+logs/
+*.pt
+__pycache__/
+cvat/
